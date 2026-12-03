@@ -1,0 +1,104 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --font-display: "EB Garamond", Garamond, "Adobe Garamond Pro", Georgia, serif;
+  --font-sans: "DM Sans", Arial, Helvetica, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-tint: var(--brand-tint);
+  --color-inverse: var(--inverse);
+}
+
+/* Complete Controller palette */
+:root {
+  --radius: 12px;
+  --background: #ffffff;
+  --foreground: #2a3b35;
+  --card: #ffffff;
+  --card-foreground: #2a3b35;
+  --popover: #ffffff;
+  --popover-foreground: #2a3b35;
+  --primary: #466359;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f6f6;
+  --secondary-foreground: #2a3b35;
+  --muted: #f6f6f6;
+  --muted-foreground: #666666;
+  --accent: #f36334;
+  --accent-foreground: #ffffff;
+  --destructive: #c0392b;
+  --destructive-foreground: #ffffff;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #f36334;
+  --brand-dark: #2a3b35;
+  --brand-soft: #6a9082;
+  --brand-tint: rgba(70, 99, 89, 0.12);
+  --inverse: #ffffff;
+  --shadow-card: 0 12px 36px rgba(42, 59, 53, 0.07);
+  --shadow-floating: 0 16px 48px rgba(42, 59, 53, 0.12);
+  --hero-overlay: linear-gradient(90deg, rgba(42, 59, 53, 0.92) 0%, rgba(42, 59, 53, 0.7) 45%, rgba(42, 59, 53, 0.15) 100%);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; }
+}
+
+@utility container-cc {
+  width: min(calc(100% - 2 * clamp(24px, 8vw, 120px)), 1080px);
+  margin-inline: auto;
+}
+@utility container-narrow {
+  width: min(calc(100% - 2 * clamp(24px, 8vw, 120px)), 760px);
+  margin-inline: auto;
+}
+@utility section-pad { padding-block: clamp(80px, 9vw, 144px); }
+@utility eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+@utility shadow-card { box-shadow: var(--shadow-card); }
+@utility shadow-floating { box-shadow: var(--shadow-floating); }
+@utility bg-hero-overlay { background: var(--hero-overlay); }
+@utility text-h1 { font-size: clamp(2.375rem, 3.76vw, 3.625rem); line-height: 1.1; letter-spacing: -0.03em; }
+@utility text-h2 { font-size: clamp(1.875rem, 2.76vw, 2.625rem); }
+@utility text-h3 { font-size: clamp(1.25rem, 1.46vw, 1.425rem); }
+@utility text-statement { font-size: clamp(2.375rem, 4.16vw, 3.875rem); line-height: 1.12; letter-spacing: -0.025em; }
+@utility text-body { font-size: 0.9375rem; line-height: 1.7; }
