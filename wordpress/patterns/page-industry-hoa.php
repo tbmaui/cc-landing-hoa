@@ -120,7 +120,7 @@ $cc_hoa_faqs = array(
 <h1 class="wp-block-heading"><?php esc_html_e( 'HOA Bookkeeping Services for', 'cc-modern' ); ?> <em><?php esc_html_e( 'Stronger', 'cc-modern' ); ?></em> <?php esc_html_e( 'Community Management', 'cc-modern' ); ?></h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"cc-hoa-lead"} -->
-<p class="cc-hoa-lead"><?php esc_html_e( 'Complete Controller helps homeowner associations maintain accurate books, improve financial transparency, track assessments, and provide board-ready reporting that supports better decisions for your community.', 'cc-modern' ); ?></p>
+<p class="cc-hoa-lead"><?php esc_html_e( 'Keep your reserve funds clean and separate from operating cash. Complete Controller helps homeowner associations maintain accurate books, improve financial transparency, track assessments, and provide board-ready reporting that supports better decisions for your community.', 'cc-modern' ); ?></p>
 <!-- /wp:paragraph -->
 <?php echo cc_modern_hoa_button(); ?>
 </div>
